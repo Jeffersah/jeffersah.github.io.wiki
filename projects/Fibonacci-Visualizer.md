@@ -40,4 +40,6 @@ It's also entirely possible to provide seed values which result in a sequence wh
 
 Well, if the seed is "Valid" in the generator you have selected, we can detect loops by when the modulo series repeats your whole seed value. If you provide a _bad_ seed array, we look for the same values as appear at the _end_ of the provided seed, which _can_ repeat eventually. For example, in the `1 1 1` example, we'll look for `1 1` since that will generate the same sequence going forward, (other than the leading 1).
 
+(Strictly speaking, we can do a little better by just looking for the _first_ few values if the seed is valid, but I didn't implement that.)
+
 [[Back to Project List|projects-list]]
